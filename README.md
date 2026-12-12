@@ -60,8 +60,9 @@ En función de la dirección de inclinación se actualiza el parámetro entero M
 
 3. Acciones de un solo disparo (`Attack` y `Jump`)
 
-- **Attack:** se dispara el parámetro Trigger Attack cuando se detecta una pulsación en pantalla mediante Touchscreen.current.primaryTouch.press.wasPressedThisFrame.
-- **Jump:** se dispara el parámetro Trigger Jump cuando el valor absoluto de la aceleración vertical supera el umbral 1.6f.
+**Attack:** se dispara el parámetro Trigger Attack cuando se detecta una pulsación en pantalla mediante Touchscreen.current.primaryTouch.press.wasPressedThisFrame.
+
+**Jump:** se dispara el parámetro Trigger Jump cuando el valor absoluto de la aceleración vertical supera el umbral 1.6f.
 
 4. GPS
 
@@ -71,4 +72,7 @@ Si el dispositivo sale del rango válido comienza una cuenta atrás manteniendo 
 
 ### Prueba
 
-![gif](gifs/gif_prueba.gif)
+![gif](Ejercicio2/Gif_prueba.gif)
+
+El siguiente gif muestra como al alejarse de la ESIT (rango válido) el personaje pasa al estado IsDead.
+![gif](Ejercicio2/Gif_prueba2.gif)
